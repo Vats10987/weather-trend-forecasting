@@ -38,8 +38,9 @@ This project analyzes the **Global Weather Repository** dataset (Kaggle) to fore
 | File / Folder | Description |
 |---|---|
 | `Weather_Trend_Forecasting.ipynb` | Main notebook: all code, outputs, charts and findings |
-| `Weather_Trend_Forecasting_Report.pdf` | Final report covering all analyses, model evaluations and visualizations |
-| `figures/` | All charts saved by the notebook (PNG), plus interactive maps (HTML) |
+| `Weather Trend Forecasting Report.pdf` | Final report covering all analyses, model evaluations and visualizations |
+| `*.png` (e.g. `3_1_temp_precip_trends.png`) | All charts saved by the notebook, numbered by notebook section |
+| `5_7_map_*.html` | Interactive maps of temperature, precipitation and PM2.5 (download and open in a browser) |
 | `requirements.txt` | Python libraries needed to run the notebook |
 | `README.md` | This file |
 
@@ -52,7 +53,7 @@ The notebook was built and tested in Google Colab.
 
 1. Open `Weather_Trend_Forecasting.ipynb` in [Google Colab](https://colab.research.google.com/) (**File → Upload notebook**, or **File → Open notebook → GitHub** and paste this repository's URL).
 2. Click **Runtime → Run all**.
-3. When prompted, allow access to Google Drive. The notebook saves the dataset and figures to a folder named `PM Accelerator_TechAssessment` in your Drive.
+3. When prompted, allow access to Google Drive. The notebook saves the dataset and figures (in a `figures` subfolder) to a folder named `PM Accelerator_TechAssessment` in your Drive.
 
 The dataset is downloaded automatically from Kaggle with `kagglehub`; no manual download is needed.
 
@@ -135,7 +136,7 @@ SARIMAX was most accurate on the test period, but the model ranking changed on a
 4. **Anomalies are mostly storms and extreme dry heat**: 1,708 readings (1%) flagged, concentrated in Iceland, the Gulf and the Pacific islands.
 5. **Data collection matters**: reading times shifted from afternoon (2024) to morning (2026) and differ by continent, which creates false year-over-year and regional temperature trends.
 
-See `Weather_Trend_Forecasting_Report.pdf` for full results and charts.
+See `Weather Trend Forecasting Report.pdf` for full results and charts.
 
 ---
 
