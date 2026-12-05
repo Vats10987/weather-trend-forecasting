@@ -29,7 +29,7 @@ This project analyzes the **Global Weather Repository** dataset (Kaggle) to fore
 
 ## Demo Video
 
-[Watch the demo video](ADD_VIDEO_LINK_HERE)
+[Watch the demo video](https://youtu.be/oktx44sEMIU)
 
 ---
 
